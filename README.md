@@ -201,6 +201,8 @@ _Source: [Official WireGuard project website](https://www.wireguard.com/)_
 
 - [MindFlavor/prometheus_wireguard_exporter](https://github.com/MindFlavor/prometheus_wireguard_exporter) - A Prometheus exporter for WireGuard, very light on your server resources.
 ![GitHub last commit](https://img.shields.io/github/last-commit/MindFlavor/prometheus_wireguard_exporter?style=flat-square&color=informational) :red_circle:
+- [pessom/wireguard-exporter](https://github.com/pessom/wireguard-exporter) - Prometheus exporter for kernel WireGuard via netlink: no `wg` binary, only `CAP_NET_ADMIN`, friendly peer names, Helm chart and Grafana dashboard.
+![GitHub last commit](https://img.shields.io/github/last-commit/pessom/wireguard-exporter?style=flat-square&color=informational) :green_circle:
 
 ### Security
 
