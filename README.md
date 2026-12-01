@@ -319,6 +319,8 @@ Beside Jason Donenfeld's implementation of the WireGuard protocol, written in C 
 
 - [boringtun](https://github.com/cloudflare/boringtun) - Userspace WireGuard implementation in Rust by Cloudflare.
 ![GitHub last commit](https://img.shields.io/github/last-commit/cloudflare/boringtun?style=flat-square&color=informational) :yellow_circle:
+- [gotatun](https://github.com/mullvad/gotatun) - Userspace WireGuard implementation in Rust by Mullvad VPN.
+![GitHub last commit](https://img.shields.io/github/last-commit/mullvad/gotatun?style=flat-square&color=informational) :green_circle:
 - [Matt Dunwoodie's implementation for OpenBSD, written in C](https://undeadly.org/cgi?action=article;sid=20200622052207).
 - [Ryota Ozaki's wg(4) implementation, for NetBSD, is written in C](https://man.netbsd.org/wg.4).
 - [smartalock/wireguard-lwip](https://github.com/smartalock/wireguard-lwip) - A C implementation of the WireGuard protocol intended to be used with the lwIP IP stack.
