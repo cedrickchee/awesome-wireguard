@@ -196,6 +196,8 @@ _Source: [Official WireGuard project website](https://www.wireguard.com/)_
 - [masipcat/wireguard-go-docker](https://github.com/masipcat/wireguard-go-docker) - WireGuard docker image.
 ![GitHub last commit](https://img.shields.io/github/last-commit/masipcat/wireguard-go-docker?style=flat-square&color=informational) :green_circle:
 - [bitwister/twine](https://github.com/bitwister/twine) - Label based route/port forwarding management tool for Docker that can be used to easily route traffic of containers from/to Wireguard container, while preserving full network isolation. ![GitHub last commit](https://img.shields.io/github/last-commit/bitwister/twine?style=flat-square&color=informational)
+- [privatebyte-com/gateway](https://github.com/privatebyte-com/gateway) - Lightweight multi-arch (`linux/amd64`, `linux/arm64`) MIT WireGuard Docker sidecar for exposing TCP/UDP services (Plex, Jellyfin, Home Assistant, game servers) behind Starlink or 5G CGNAT via `network_mode: "service:gateway"`.
+![GitHub last commit](https://img.shields.io/github/last-commit/privatebyte-com/gateway?style=flat-square&color=informational) :green_circle:
 
 ### Monitoring
 
