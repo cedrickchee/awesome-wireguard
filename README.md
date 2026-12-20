@@ -128,6 +128,8 @@ _Source: [Official WireGuard project website](https://www.wireguard.com/)_
 ![GitHub last commit](https://img.shields.io/github/last-commit/burghardt/easy-wg-quick?style=flat-square&color=informational) :green_circle:
 - [dsnet](https://github.com/naggie/dsnet/) - Simple command to manage a centralised wireguard VPN. Think wg-quick but quicker: key generation + address allocation.
 ![GitHub last commit](https://img.shields.io/github/last-commit/naggie/dsnet?style=flat-square&color=informational) :green_circle:
+- [wg-provisioner](https://github.com/GetPrivateIP/wg-provisioner) - Node.js library that provisions WireGuard peers with dedicated public IPs, per-peer SNAT and bandwidth throttling. Used in production by GetPrivateIP.
+- ![GitHub last commit](https://img.shields.io/github/last-commit/GetPrivateIP/wg-provisioner?style=flat-square&color=informational) :green_circle:
 - [wgctrl](https://github.com/WireGuard/wgctrl-go) - Package wgctrl enables control of WireGuard interfaces on multiple platforms.
 ![GitHub last commit](https://img.shields.io/github/last-commit/WireGuard/wgctrl-go?style=flat-square&color=informational) :red_circle: 
 - [wgzero](https://github.com/finzzz/wgzero) - Zero overhead wireguard setup.
