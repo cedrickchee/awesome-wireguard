@@ -245,6 +245,7 @@ _Source: [Official WireGuard project website](https://www.wireguard.com/)_
 
 #### Web
 
+- [VPNSmith WireGuard config generator](https://www.vpnsmith.com/en/tools/wireguard-config-generator) - Free online WireGuard config generator. Curve25519 keys are generated in the browser and nothing is sent to the server.
 - [vx3r/wg-gen-web](https://github.com/vx3r/wg-gen-web) - Simple Web based configuration generator for WireGuard.
 ![GitHub last commit](https://img.shields.io/github/last-commit/vx3r/wg-gen-web?style=flat-square&color=informational) :red_circle:
 - [Subspace](https://github.com/subspacecommunity/subspace) - A simple WireGuard VPN server GUI.
