@@ -259,6 +259,8 @@ _Source: [Official WireGuard project website](https://www.wireguard.com/)_
 ![GitHub last commit](https://img.shields.io/github/last-commit/h44z/wg-portal?style=flat-square&color=informational) :green_circle:
 - [brsyuksel/wghttp](https://github.com/brsyuksel/wghttp/) - A http server helps managing wireguard devices and peers on kernel level.
 ![GitHub last commit](https://img.shields.io/github/last-commit/brsyuksel/wghttp?style=flat-square&color=informational) :green_circle:
+- [suquant/wgrest](https://github.com/suquant/wgrest) - Add, pause and remove devices from a web page or a REST API, on a Linux server or an OpenWrt router.
+![GitHub last commit](https://img.shields.io/github/last-commit/suquant/wgrest?style=flat-square&color=informational) :green_circle:
 
 #### Desktop
 
